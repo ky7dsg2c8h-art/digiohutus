@@ -1,0 +1,79 @@
+{
+  "siteTitle": "Digiohutus · 9. klass",
+  "siteSubtitle": "Informaatika kursus · 7 tundi",
+  "githubRepoUrl": "",
+  "lessons": [
+    {
+      "id": "avaleht",
+      "number": null,
+      "title": "Kursuse ülevaade",
+      "shortTitle": "Avaleht",
+      "summary": "Üldandmed, õppija profiil ja kõigi 7 tunni sisukord",
+      "file": "materjalid/00-avaleht.md",
+      "duration": "7 × 45 min"
+    },
+    {
+      "id": "tund-1",
+      "number": 1,
+      "title": "Digitaalne identiteet ja tehisaru",
+      "shortTitle": "Digitaalne identiteet ja tehisaru",
+      "summary": "Digitaalne jalajälg, EXIF-metaandmed, tehisaru hallutsineerimine, andmelekked ja süvavõltsingud.",
+      "file": "materjalid/01-digitaalne-identiteet-ja-tehisaru.md",
+      "duration": "45 min"
+    },
+    {
+      "id": "tund-2",
+      "number": 2,
+      "title": "Nutiseadmete kasutamise kokkulepped koolis",
+      "shortTitle": "Nutiseadmete kokkulepped",
+      "summary": "Kooli kodukord, fookusrežiim (DND), kontekstivahetus ja koolivõrgu reeglid.",
+      "file": "materjalid/02-nutiseadmete-kasutamise-kokkulepped.md",
+      "duration": "45 min"
+    },
+    {
+      "id": "tund-3",
+      "number": 3,
+      "title": "Veebiriskid ja tehisaru",
+      "shortTitle": "Veebiriskid ja tehisaru",
+      "summary": "Õngitsus, sotsiaalne manipulatsioon, domeeninime lugemine ja küberkiusamise tõendid.",
+      "file": "materjalid/03-veebiriskid-ja-tehisaru.md",
+      "duration": "45 min"
+    },
+    {
+      "id": "tund-4",
+      "number": 4,
+      "title": "Privaatsus",
+      "shortTitle": "Privaatsus",
+      "summary": "Küpsised, brauseri sõrmejälg, rakenduste õigused, GDPR ja digiteenuste määrus (DSA).",
+      "file": "materjalid/04-privaatsus.md",
+      "duration": "45 min"
+    },
+    {
+      "id": "tund-5",
+      "number": 5,
+      "title": "Digivahendite mõju tervisele",
+      "shortTitle": "Mõju tervisele",
+      "summary": "Aktiivne vs passiivne ekraaniaeg, ergonoomika, 20-20-20 reegel ja unehügieen.",
+      "file": "materjalid/05-digivahendite-moju-tervisele.md",
+      "duration": "45 min"
+    },
+    {
+      "id": "tund-6",
+      "number": 6,
+      "title": "Nutiseadmete ja arvutite turvalisus",
+      "shortTitle": "Seadmete turvalisus",
+      "summary": "Paroolifraasid, paroolihaldur, 2FA, turvauuendused ja automaatne varundamine.",
+      "file": "materjalid/06-nutiseadmete-ja-arvutite-turvalisus.md",
+      "duration": "45 min"
+    },
+    {
+      "id": "tund-7",
+      "number": 7,
+      "title": "Ründed ja lihtsamad kaitsemeetodid",
+      "shortTitle": "Ründed ja kaitsemeetmed",
+      "summary": "Pahavara, lunavara, robotvõrgustik, DDoS, tulemüür, VPN ja vähima õiguse printsiip.",
+      "file": "materjalid/07-runded-ja-lihtsamad-kaitsemeetodid.md",
+      "duration": "45 min"
+    }
+  ]
+}
