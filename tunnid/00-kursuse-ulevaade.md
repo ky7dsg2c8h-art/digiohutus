@@ -7,7 +7,6 @@ See kaust sisaldab kõigi 8 tunni eraldi Markdown-faile, mis on üles ehitatud k
 * **Sihtrühm:** 6. klass (II kooliaste)
 * **Maht:** 8 tundi × 45 minutit
 * **45-minutilise tunni rütm:** 20 min teooria (videod, viidatud õpiku-/loengutekst, tabelid või kõrvuti loetelud) + 20 min praktilised ülesanded + 5 min tunnikontroll
-* **Persoona:** 6. klassi poiss, kellel on raskendatud keskendumine ja kes vajab rohkem praktilisi ning interaktiivseid ülesandeid. Arvutid ja nutiseadmed pakuvad talle huvi, kuid ta ise ei tea digiohutusest veel palju. Muudes ainetes teeb ta pigem miinimumi, kuid huvitavates ja päriselulistes ülesannetes on ta kohusetundlik.
 * **Kujunduspõhimõtted:**
   * Viidatud teooria kasutaja antud allikatest ja õpikutest, koos otselinkidega videotele ja lugemismaterjalidele.
   * Selged mõistete plokid tundides, kus uusi mõisteid tutvustatakse.
@@ -30,3 +29,7 @@ See kaust sisaldab kõigi 8 tunni eraldi Markdown-faile, mis on üles ehitatud k
 | [07-tehisaru.md](./07-tehisaru.md) | 7. Tehisaru | „Tehis vs aru“ + 3 AI vastuse faktikontroll + 2 AI fakti kontroll + 2 head *prompt*'i | Targalt Internetis, RaRa, RIA ITVaatlik, MIHUS, TI-Hüpe |
 | [08-digivahendite-moju-tervisele.md](./08-digivahendite-moju-tervisele.md) | 8. Digivahendite mõju tervisele | 10-väitega test + tooli kontroll ja paus + Öövalgus ja õhtune tegevus + tervislik päevaplaan | `2026_Digiohutus_Arvutis6ltuvus.pptx.pdf`, TLÜ `opik2`, TÜ ergonoomika, Peaasi.ee |
 | [09-abi-ja-kontaktid.md](./09-abi-ja-kontaktid.md) | Abi ja kontaktid | Kust saada abi + 4 sammu „Kui midagi juhtub“ | Lasteabi, PPA, Vihjeliin, CERT-EE, Peaasi.ee |
+
+## Persoona
+
+**Persoona:** 6. klassi poiss, kellel on raskendatud keskendumine ja vajab rohkem praktilisi ülesandeid. Arvutid ja nutiseadmed pakuvad talle huvi ning kodus on tal vanem õde, kes on tehnoloogia valdkonnas tegija, vanem õde on nooremale suureks eeskujuks. Muudes ainetes on poiss pigem miinimumi täitev õpilane, kuid talle huvipakkuvates teemades kohusetundlik. Kasulik oleks tunni ülesanded/materjalid koostada võimalikult huvitavateks ning viisil, et õpitu seostuks tema isikliku eluga ning õpetaks lahendama päris elu praktilisi probleeme.
