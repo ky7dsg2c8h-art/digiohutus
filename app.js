@@ -712,7 +712,7 @@
     main.innerHTML = `
       <section class="hero">
         <div class="hero-copy">
-          <div class="hero-kicker">6. klass · Digiohutus · 8 × 45 min</div>
+          <div class="hero-kicker">6. klass · Digiohutus · 8 tundi</div>
           <h1>Ole netis <em>tark</em> ja hoia oma andmed kaitstud.</h1>
           <p class="hero-description">
             Praktilised tunnid lühikeste videote, päriselu näidete ja käed-külge ülesannetega — mängunimedest ja privaatsusest kuni tehisaru ja uneni.
@@ -720,13 +720,6 @@
           <div class="hero-actions">
             <a href="#tund-1" class="button primary">Alusta 1. tunniga →</a>
             <a href="#abi" class="button ghost">Abi ja kontaktid</a>
-          </div>
-          <div class="hero-meta">
-            <span>20 min teooria</span>
-            <span>·</span>
-            <span>20 min praktika</span>
-            <span>·</span>
-            <span>5 min tunnikontroll</span>
           </div>
         </div>
         <div class="hero-visual" aria-hidden="true">
@@ -1148,32 +1141,20 @@
           <span class="eyebrow" style="margin:0;">${lesson.num}. tund · ${escHtml(lesson.tag)}</span>
         </div>
         <h1>${lesson.num}. tund: ${escHtml(lesson.title)}</h1>
-        <div class="lesson-meta-row">
-          <span class="meta-pill accent">45 minutit</span>
-          <span class="meta-pill">20 min teooria</span>
-          <span class="meta-pill">20 min praktika</span>
-          <span class="meta-pill">5 min tunnikontroll</span>
-        </div>
         <div class="notice"><strong>Tunni eesmärk:</strong> ${formatInline(lesson.summary)}</div>
       </header>
 
       ${teacherHtml}
 
       <section class="lesson-section" id="teooria">
-        <div class="section-bar">
-          <h2>Teooria osa</h2>
-          <span class="section-tag">~20 min</span>
-        </div>
+        <div class="section-bar"><h2>Teooria osa</h2></div>
         ${renderTheory(lesson.theoryMd)}
       </section>
 
       ${glossarySection}
 
       <section class="lesson-section" id="praktika">
-        <div class="section-bar">
-          <h2>Praktiline osa</h2>
-          <span class="section-tag">~20 min</span>
-        </div>
+        <div class="section-bar"><h2>Praktiline osa</h2></div>
         ${tasksHtml}
         <div class="task-toolbar">
           <span class="save-status" id="saveStatus">Vastused salvestuvad automaatselt selles brauseris</span>
@@ -1186,10 +1167,7 @@
       </section>
 
       <section class="lesson-section" id="tunnikontroll">
-        <div class="section-bar">
-          <h2>Tunnikontroll</h2>
-          <span class="section-tag">~5 min</span>
-        </div>
+        <div class="section-bar"><h2>Tunnikontroll</h2></div>
         ${renderStudentQuiz(lesson)}
       </section>
 
