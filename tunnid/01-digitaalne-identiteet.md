@@ -60,8 +60,11 @@ Nutitelefonid ja kaamerad salvestavad tavalise pildifaili sisse tehnilist lisain
 
 **2. Ülesanne:**
 1. Lae alla [näidisfoto koerast](./pildid/naidisfoto-koer.jpg) (saadaval ka [GitHubis](https://github.com/ky7dsg2c8h-art/digiohutus-naidisfotod/blob/main/naidisfoto-koer.jpg)).
-2. Tee allalaaditud failil paremklõps → Atribuudid (*Properties*) → Üksikasjad (*Details*) (Macis: Finder → *Get Info* või ava pilt Eelvaates ja vali *Tools → Show Inspector*).
-3. Leia ja kirjuta üles: a) mis kuupäeval pilt tehti? b) mis telefoniga/seadmega? c) kas seal on GPS-koordinaadid (ja mis kohta need kaardil näitavad)? d) mis on kirjas pildi kirjelduses (*Description*)?
+2. Ava pildi peidetud failiinfo vastavalt oma seadmele:
+   * **Windows-arvuti:** tee allalaaditud failil paremklõps → Atribuudid (*Properties*) → vahekaart Üksikasjad (*Details*). Keri allapoole ja vaata jaotisi Kirjeldus (*Description* — rida *Title* või *Subject*), Lähtekoht (*Origin* — *Date taken*), Kaamera (*Camera*) ning kõige all `GPS` (koordinaadid võid kopeerida Google Mapsi, et näha asukohta kaardil).
+   * **Mac-arvuti:** ava pilt rakenduses Eelvaade (*Preview*) ja vali ülamenüüst *Tools* → *Show Inspector* (või vajuta `⌘I`). Klõpsa avanenud aknas `ⓘ` info-vahekaardile ja vaata seal eraldi läbi alamkaardid `Exif` (kuupäev), `TIFF` (seade ja kirjeldus), `IPTC` (kirjeldus) ning `GPS` (koordinaadid ja kaart).
+   * **Chromebook, telefon või muu seade:** ava pilt Galeriis / rakenduses *Photos* ja vajuta `ⓘ` (*Info* / *Details*). Kui sinu seade ei näita kõiki välju, võid selle tunni näidispildi kontrollimiseks kasutada lehte [jimpl.com](https://jimpl.com/) *(enda isiklikke fotosid ära võõrastele lehtedele üles lae!)*.
+3. Leia ja kirjuta üles: a) mis kuupäeval pilt tehti? b) mis telefoniga/seadmega? c) mis on GPS-koordinaadid ja mis kohta need kaardil näitavad? d) mis on kirjas pildi kirjelduses (*Description*)?
 
 > **Sinu vastus:**
 >
@@ -143,10 +146,10 @@ Nutitelefonid ja kaamerad salvestavad tavalise pildifaili sisse tehnilist lisain
 
 **2. Ülesanne: Näidisfoto peidetud info (EXIF)**
 
-* **a) Kuupäev:** 1. jaanuar 2028 (`2028:01:01 12:00:00`, ajavöönd `+09:00`).
-* **b) Telefon/seade:** Apple `Newton Messagepad`.
-* **c) GPS-koordinaadid:** `37° 30' 12" N, 130° 51' 58" E` — Ulleungdo saar Lõuna-Koreas.
-* **d) Kirjeldus** (*Description*): `Maailma Kõige Nunnum Koer`.
+* **a) Kuupäev:** 1. jaanuar 2028 (`2028:01:01 12:00:00`, ajavöönd `+09:00`). *(Macis: `Exif` / `TIFF`; Windowsis: Origin → Date taken)*
+* **b) Telefon/seade:** Apple `Newton Messagepad`. *(Macis: `TIFF`; Windowsis: Camera)*
+* **c) GPS-koordinaadid:** `37° 30' 12" N, 130° 51' 58" E` — Ulleungdo saar Lõuna-Koreas. *(Macis: `GPS`; Windowsis: GPS)*
+* **d) Kirjeldus** (*Description*): `Maailma Kõige Nunnum Koer`. *(Macis: `TIFF` ja `IPTC`; Windowsis: Description → Title / Subject)*
 
 **3. Ülesanne: Hinda 5 juhtumit**
 
