@@ -32,4 +32,4 @@ See kaust sisaldab kõigi 8 tunni eraldi Markdown-faile, mis on üles ehitatud k
 
 ## Persoona
 
-**Persoona:** 6. klassi poiss, kellel on raskendatud keskendumine ja vajab rohkem praktilisi ülesandeid. Arvutid ja nutiseadmed pakuvad talle huvi ning kodus on tal vanem õde, kes on tehnoloogia valdkonnas tegija, vanem õde on nooremale suureks eeskujuks. Muudes ainetes on poiss pigem miinimumi täitev õpilane, kuid talle huvipakkuvates teemades kohusetundlik. Kasulik oleks tunni ülesanded/materjalid koostada võimalikult huvitavateks ning viisil, et õpitu seostuks tema isikliku eluga ning õpetaks lahendama päris elu praktilisi probleeme.
+6. klassi poiss, kellel on raskendatud keskendumine ja vajab rohkem praktilisi ülesandeid. Arvutid ja nutiseadmed pakuvad talle huvi ning kodus on tal vanem õde, kes on tehnoloogia valdkonnas tegija, vanem õde on nooremale suureks eeskujuks. Muudes ainetes on poiss pigem miinimumi täitev õpilane, kuid talle huvipakkuvates teemades kohusetundlik. Kasulik oleks tunni ülesanded/materjalid koostada võimalikult huvitavateks ning viisil, et õpitu seostuks tema isikliku eluga ning õpetaks lahendama päris elu praktilisi probleeme.

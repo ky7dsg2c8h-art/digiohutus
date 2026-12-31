@@ -327,8 +327,8 @@
         continue;
       }
 
-      // Ordered list (with optional nested bullets)
-      if (/^\d+\.\s+/.test(trimmed)) {
+      // Ordered list (starts only on "1. " so Estonian ordinals like "6. klassi" stay paragraphs)
+      if (/^1\.\s+/.test(trimmed)) {
         const items = [];
         while (i < lines.length && /^\d+\.\s+/.test(lines[i].trim())) {
           const mainText = lines[i].trim().replace(/^\d+\.\s+/, "");
@@ -404,7 +404,7 @@
           t.startsWith("<div") ||
           /^!\[/.test(t) ||
           /^\*\s+/.test(t) ||
-          /^\d+\.\s+/.test(t) ||
+          /^1\.\s+/.test(t) ||
           /^---+$/.test(t)
         ) {
           break;
