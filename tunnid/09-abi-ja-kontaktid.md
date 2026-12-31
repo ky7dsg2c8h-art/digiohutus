@@ -25,7 +25,7 @@ Sa ei pea internetimurega kunagi üksi jääma. Kui midagi läks valesti (näite
 | Veebipolitseinikud | [politsei.ee/et/veebipolitseinikud](https://www.politsei.ee/et/veebipolitseinikud) | Libakonto, laim, ähvardus, sinu pildi/video loata jagamine või veebipettus. |
 | Vihjeliin | [vihjeliin.targaltinternetis.ee](https://vihjeliin.targaltinternetis.ee/) | Ebaseaduslikust sisust internetis anonüümselt teatamiseks. |
 | CERT-EE (RIA) | `cert@cert.ee` · [ria.ee](https://www.ria.ee/) | Õngitsuslehed, suuremad küberründed ja pahavara Eestis. |
-| Peaasi.ee | [peaasi.ee](https://peaasi.ee/) | Kui mureks on stress, uni või liiga palju aega ekraani ees. |
+| Peaasi.ee | [peaasi.ee](https://peaasi.ee/) | Vaimse tervise murede korral (tasuta info ja nõustamine noortele). |
 | Hädaabi | Telefon 112 | Kui kellegi elu või tervis on vahetus ohus. |
 
-> **Meeldetuletus:** Abi küsimine ei ole kitumine ega nõrkus — see on tark viis olukord kiiresti korda saada.
+> **Meeldetuletus:** Abi küsimine ei ole kitumine ega nõrkus — see on tark viis olukorra lahendamiseks.
