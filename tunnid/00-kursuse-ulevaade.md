@@ -7,14 +7,6 @@ See kaust sisaldab kõigi 8 tunni eraldi Markdown-faile, mis on üles ehitatud k
 * **Sihtrühm:** 6. klass (II kooliaste)
 * **Maht:** 8 tundi × 45 minutit
 * **45-minutilise tunni rütm:** 20 min teooria (videod, viidatud õpiku-/loengutekst, tabelid või kõrvuti loetelud) + 20 min praktilised ülesanded + 5 min tunnikontroll
-* **Kujunduspõhimõtted:**
-  * Viidatud teooria kasutaja antud allikatest ja õpikutest, koos otselinkidega videotele ja lugemismaterjalidele.
-  * Selged mõistete plokid tundides, kus uusi mõisteid tutvustatakse.
-  * Võrdlused („Sobib / Ei sobi“, „Poolt / Vastu“) esitatud kahe kõrvuti loeteluna.
-  * Iga praktilise ülesande juures on vastusekoht (tekstikast / tühi tabel).
-  * Pildid ainult siis, kui on olemas päris, viidatud pilt või joonis.
-  * **Õpilase vaade (`## ÕPILASELE`):** eesmärk, teooria, mõisted (vajadusel), praktilised ülesanded (tühjade vastuseväljadega), tühi tunnikontroll ja lisalugemine.
-  * **Õpetaja vaade (`## ÕPETAJALE`):** vanuseaste, tunnikava, õpieesmärk ja õpitulemused, päriselu seos, kasutatud algallikad, hindamine ja täidetud õiged vastused.
 
 ## Kõigi 8 tunni sisukord
 
